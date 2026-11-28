@@ -31,8 +31,8 @@ The whole pipeline (base models, rule baseline, training, every score, GGUF expo
 ## Run it locally
 
 ```bash
-# 1. get the model (https://huggingface.co/TODO_HF_USER/pakaddress-qwen3-1.7b-gguf)
-huggingface-cli download TODO_HF_USER/pakaddress-qwen3-1.7b-gguf pakaddress-qwen3-1.7b-Q4_K_M.gguf --local-dir .
+# 1. get the model (https://huggingface.co/AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf)
+hf download AbdulRahmanAzam/pakaddress-qwen3-1.7b-gguf pakaddress-qwen3-1.7b-Q4_K_M.gguf --local-dir .
 # 2. serve it with llama.cpp (CPU is fine)
 llama-server -m pakaddress-qwen3-1.7b-Q4_K_M.gguf --port 8080 -c 2048 --jinja --temp 0
 # 3. web app, Node 18+, no npm install
